@@ -28,7 +28,7 @@
 
 html {
   scroll-behavior: smooth;
-  scroll-padding-top: var(--nav-height); /* les ancres passent sous la navbar */
+  scroll-padding-top: var(--nav-height); 
 }
 
 body {
@@ -59,7 +59,7 @@ a {
 h1, h2, h3, h4 {
   font-family: var(--font-body);
   color: var(--gray-900);
-  letter-spacing: -0.02em;      /* tracking-tight */
+  letter-spacing: -0.02em;      
   text-align: center;
 }
 
@@ -199,33 +199,33 @@ h4 { font-size: 1.05rem; font-weight: 600; }
 }
 
 
-/* Lecteur vidéo de la section Welcome */
+
 .video-container {
-  max-width: 32rem;     /* pas plus large que la rangée de boutons */
-  margin: 0 auto;        /* centré, aligné avec les boutons */
+  max-width: 32rem;     
+  margin: 0 auto;        
 }
 
 .video-container iframe {
   width: 100%;
-  aspect-ratio: 16 / 9;   /* format vidéo standard, hauteur automatique */
+  aspect-ratio: 16 / 9;   
   border: none;
-  border-radius: 0.5rem; /* même arrondi que tes cartes et boutons */
+  border-radius: 0.5rem; 
   box-shadow: 0 10px 25px rgba(17, 24, 39, 0.08);
 }
 
 /* ---------- 5. Section Projects ---------- */
-/* Graphiques de la page projet : taille maîtrisée et centrés */
+
 .project-figure {
-  margin: 0 auto 2rem;          /* centré, espace sous la figure */
-  max-width: 40rem;             /* largeur confortable sans déborder */
+  margin: 0 auto 2rem;         
+  max-width: 40rem;             
 }
 
 .project-figure img {
   display: block;
   width: 100%;
-  height: auto;                  /* garde les proportions */
-  border-radius: 0.5rem;         /* même arrondi discret que tes cartes */
-  border: 1px solid var(--gray-200);  /* encadre le graphe, optionnel */
+  height: auto;                 
+  border-radius: 0.5rem;        
+  border: 1px solid var(--gray-200); 
 }
 
 .project-figure figcaption {
@@ -234,7 +234,7 @@ h4 { font-size: 1.05rem; font-weight: 600; }
   color: var(--gray-600);
   margin-top: 0.5rem;
 }
-/* Logotype de l'université en tête de page projet */
+
 .page-project-logo {
   display: block;
   width: 12rem;
@@ -264,20 +264,20 @@ h4 { font-size: 1.05rem; font-weight: 600; }
   transform: translateY(-3px);
 }
 
-/* Conteneur de l'image de carte avec logo superposé */
+
 .project-media {
-  position: relative;          /* c'est lui qui ancre le logo */
+  position: relative;         
 }
 
-/* Image : cadrage un peu plus aéré et recentré */
+
 .project-image {
   width: 100%;
-  height: 13rem;               /* était 11rem : gagne en hauteur */
+  height: 13rem;               
   object-fit: cover;
-  object-position: center 30%; /* remonte le cadrage vers le haut de la photo (les bâtiments) */
+  object-position: center 30%;
 }
 
-/* Logo officiel Repères de crues en bas à droite de la photo */
+
 .card-overlay-logo {
   position: absolute;
   bottom: 0.75rem;
@@ -301,7 +301,7 @@ h4 { font-size: 1.05rem; font-weight: 600; }
 .project-description {
   font-size: 0.9rem;
   color: var(--gray-600);
-  margin-bottom: 2rem;        /* était 1rem */
+  margin-bottom: 2rem;       
   text-align: justify;
 }
 
@@ -317,17 +317,17 @@ h4 { font-size: 1.05rem; font-weight: 600; }
   margin-top: 2rem;
 }
 
-/* Pages projet : contenu resserré au centre, larges marges des deux côtés */
+
 .page-project .container {
-  max-width: 50rem;      /* même largeur que tes blocs Mobility et Skills */
-  margin-inline: auto;   /* centre le bloc quel que soit l'écran */
+  max-width: 50rem;     
+  margin-inline: auto;  
   padding-inline: 2rem;
 }
 
-/* Respiration entre les paragraphes : resserrée */
+
 .page-project p {
   text-align: justify;
-  margin-bottom: 1.2rem;     /* était 2.4rem */
+  margin-bottom: 1.2rem;    
 }
 
 .project-tags span {
@@ -371,7 +371,7 @@ h4 { font-size: 1.05rem; font-weight: 600; }
 
 .project-badge {
   position: absolute;
-  right: 1.25rem;      /* aligné sur le padding de .project-info */
+  right: 1.25rem;      
   bottom: 1.25rem;
   font-size: 0.75rem;
   font-weight: 600;
@@ -405,7 +405,7 @@ h4 { font-size: 1.05rem; font-weight: 600; }
 .doc-link {
   display: block;
   width: fit-content;
-  margin: 0.75rem auto 0;   /* auto à gauche et à droite = centré */
+  margin: 0.75rem auto 0;   
   font-weight: 600;
   color: var(--primary);
 }
@@ -429,7 +429,7 @@ h4 { font-size: 1.05rem; font-weight: 600; }
   color: var(--gray-600);
 }
 
-/* logos Agence de l'eau et EDF agrandis */
+
 .mjg-interview .engagement-logo {
   width: 4rem;
   height: 4rem;
@@ -471,7 +471,7 @@ p a:hover {
   height: 4.5rem;
 }
 
-/* logo The Ocean Cleanup plus petit que les autres */
+
 .mobility-item img[src$="logo-theoceancleanup-v2.jpg"] {
   width: 3rem;
   height: 3rem;
@@ -525,7 +525,7 @@ p a:hover {
 }
 
 .skill-icon {
-  display: block;   /* un SVG inline se cale sur la ligne de base du texte : décalage vertical sinon */
+  display: block;  
   width: 1.4rem;
   height: 1.4rem;
   flex-shrink: 0;
@@ -535,14 +535,14 @@ p a:hover {
   padding: 2px;
 }
 
-/* la paire Tools + Systems côte à côte, centrée dans la moitié droite */
+
 .skills-pair {
   display: flex;
   justify-content: center;
   gap: 3.5rem;
 }
 
-/* chaque colonne : titre centré, bloc centré en dessous */
+
 .skills-col--tools,
 .skills-col--systems {
   display: flex;
@@ -550,7 +550,7 @@ p a:hover {
   align-items: center;
 }
 
-/* à l'intérieur de chaque bloc : logos et textes alignés à gauche, uns sous les autres */
+
 .skills-col--tools .tools-list,
 .skills-col--systems .tools-list {
   display: flex;
@@ -558,14 +558,13 @@ p a:hover {
   align-items: flex-start;
 }
 
-/* décale le bloc Languages entier (Python + accolade + SQL + accolade)
-   sous le titre, sans toucher à son organisation interne */
+
 .skills-col--languages {
   width: fit-content;
   margin-inline: auto;
 }
 
-/* accolade englobant chaque groupe de sous-compétences */
+
 .skill-bracket {
   position: relative;
   padding-left: 1rem;
