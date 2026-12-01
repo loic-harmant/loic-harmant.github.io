@@ -214,6 +214,35 @@ h4 { font-size: 1.05rem; font-weight: 600; }
 }
 
 /* ---------- 5. Section Projects ---------- */
+/* Paire de photos terrain dans une page projet */
+.project-photos {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.25rem;
+  margin: 0 auto 2rem;
+  max-width: 46rem;
+}
+
+.project-photo img {
+  width: 100%;
+  height: 14rem;           /* hauteur commune : les deux photos s'alignent */
+  object-fit: cover;
+  border-radius: 0.5rem;
+  border: 1px solid var(--gray-200);
+}
+
+.project-photo figcaption {
+  text-align: center;
+  font-size: 0.875rem;
+  color: var(--gray-600);
+  margin-top: 0.5rem;
+}
+
+@media (max-width: 40rem) {
+  .project-photos {
+    grid-template-columns: 1fr;   /* en dessous de 640px, empilées */
+  }
+}
 
 .project-figure {
   margin: 0 auto 2rem;         
