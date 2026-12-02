@@ -613,6 +613,26 @@ p a:hover {
 }
 
 /* ---------- 9. Section Passions ---------- */
+/* Photo vitrine sous les cartes Passions */
+.passion-showcase {
+  max-width: 24rem;      /* ≈ la largeur d'une carte */
+  margin: 2rem auto 0;  /* centrée sur l'axe du titre */
+}
+
+.passion-showcase img {
+  width: 100%;
+  height: auto;
+  border-radius: 0.75rem;      /* même arrondi que les cartes */
+  border: 1px solid var(--gray-200);
+  box-shadow: 0 10px 25px rgba(17, 24, 39, 0.08);
+}
+
+.passion-showcase figcaption {
+  text-align: center;
+  font-size: 0.875rem;
+  color: var(--gray-600);
+  margin-top: 0.5rem;
+}
 .section-passions {
   background: var(--gray-50);
 }
