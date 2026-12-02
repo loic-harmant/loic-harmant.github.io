@@ -464,6 +464,23 @@ h4 { font-size: 1.05rem; font-weight: 600; }
   height: 4rem;
 }
 
+
+.profile-photo {
+  width: 3.5rem;
+  height: 3.5rem;
+  border-radius: 9999px;   
+  object-fit: cover;
+  flex-shrink: 0;
+  border: 2px solid var(--gray-200);
+}
+
+
+.engagement-header .org-logo {
+  margin-left: auto;
+  width: 3rem;
+  height: 3rem;
+}
+
 /* ---------- 7. Section Mobility ---------- */
 p a {
   color: var(--primary);
