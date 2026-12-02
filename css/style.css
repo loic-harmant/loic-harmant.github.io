@@ -649,7 +649,7 @@ p a:hover {
   border: 1px solid var(--gray-200);
   border-radius: 0.75rem;
   padding: 1.5rem;
-  text-align: center;
+  text-align: justify;
   transition: box-shadow 0.2s ease;
 }
 
