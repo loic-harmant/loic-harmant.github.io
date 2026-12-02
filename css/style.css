@@ -649,7 +649,7 @@ p a:hover {
   border: 1px solid var(--gray-200);
   border-radius: 0.75rem;
   padding: 1.5rem;
-  text-align: justify;
+  text-align: center;
   transition: box-shadow 0.2s ease;
 }
 
@@ -667,6 +667,7 @@ p a:hover {
   margin-top: 0.5rem;
   font-size: 0.9rem;
   color: var(--gray-600);
+  text-align: justify;
 }
 
 /* ---------- 10. Section Civic ---------- */
